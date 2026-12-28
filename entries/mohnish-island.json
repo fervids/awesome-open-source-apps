@@ -1,0 +1,11 @@
+{
+  "name": "Mohnish Island",
+  "url": "https://mohnish-ydv.github.io/mohnish-island/",
+  "repository": "https://github.com/mohnish-ydv/mohnish-island",
+  "description": "Android overlay that shows music, charging, notifications, calls, timers and other live activities in a pill at the top of the screen.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": ["notifications", "offline", "privacy"],
+  "license": "MIT",
+  "platforms": ["android"]
+}
