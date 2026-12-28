@@ -1,46 +1,62 @@
 {
+  "claimshelf": {
+    "stars": 4,
+    "archived": false
+  },
+  "clipslurp": {
+    "stars": 0,
+    "archived": false
+  },
   "cryptomator": {
-    "stars": 16749,
+    "stars": 16791,
     "archived": false
   },
   "delta-chat": {
-    "stars": 1666,
+    "stars": 1672,
     "archived": false
   },
   "flameshot": {
-    "stars": 31989,
+    "stars": 32030,
     "archived": false
   },
   "gramps": {
-    "stars": 3241,
+    "stars": 3274,
     "archived": false
   },
   "handbrake": {
-    "stars": 25486,
+    "stars": 25614,
     "archived": false
   },
   "joplin": {
-    "stars": 57776,
+    "stars": 57862,
     "archived": false
   },
   "kdenlive": {
-    "stars": 6371,
+    "stars": 6427,
+    "archived": false
+  },
+  "lille": {
+    "stars": 1,
     "archived": false
   },
   "localsend": {
-    "stars": 105525,
+    "stars": 106884,
     "archived": false
   },
   "logseq": {
-    "stars": 46008,
+    "stars": 46111,
     "archived": false
   },
   "macpad": {
     "stars": 8,
     "archived": false
   },
+  "mohnish-island": {
+    "stars": 16,
+    "archived": false
+  },
   "newpipe": {
-    "stars": 41552,
+    "stars": 41683,
     "archived": false
   },
   "nks-audiolink": {
@@ -48,23 +64,23 @@
     "archived": false
   },
   "nks-task-manager": {
-    "stars": 2,
+    "stars": 3,
     "archived": false
   },
   "obs-studio": {
-    "stars": 81443,
+    "stars": 81883,
     "archived": false
   },
   "openttd": {
-    "stars": 8618,
+    "stars": 8638,
     "archived": false
   },
   "ownnotes": {
-    "stars": 0,
+    "stars": 2,
     "archived": false
   },
   "owntalk": {
-    "stars": 3,
+    "stars": 4,
     "archived": false
   },
   "playdeck": {
@@ -72,11 +88,11 @@
     "archived": false
   },
   "powertoys": {
-    "stars": 142714,
+    "stars": 143150,
     "archived": false
   },
   "rustdesk": {
-    "stars": 136888,
+    "stars": 138095,
     "archived": false
   },
   "sarahs-toolkit": {
@@ -84,23 +100,23 @@
     "archived": false
   },
   "signal": {
-    "stars": 29843,
+    "stars": 29859,
     "archived": false
   },
   "stellarium": {
-    "stars": 10266,
+    "stars": 10282,
     "archived": false
   },
   "super-productivity": {
-    "stars": 24848,
+    "stars": 24985,
     "archived": false
   },
   "syncthing": {
-    "stars": 91995,
+    "stars": 92268,
     "archived": false
   },
   "tasks-org": {
-    "stars": 5900,
+    "stars": 5911,
     "archived": false
   },
   "textida": {
@@ -108,15 +124,19 @@
     "archived": false
   },
   "the-battle-for-wesnoth": {
-    "stars": 7046,
+    "stars": 7049,
     "archived": false
   },
   "tripleclick": {
     "stars": 9,
     "archived": false
   },
+  "uvim": {
+    "stars": 24,
+    "archived": false
+  },
   "vlc": {
-    "stars": 20904,
+    "stars": 20989,
     "archived": false
   },
   "yoio": {
