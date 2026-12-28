@@ -1,22 +1,11 @@
 {
-  "id": "mohnish-island",
   "name": "Mohnish Island",
-  "tagline": "Dynamic Island-style live activities pill for Android",
-  "description": "A free, open-source Dynamic Island-style pill for Android that shows music, charging, notifications, calls, timers and more as live activities. It has no ads, no tracking and no INTERNET permission, and works fully offline on Android 9 and newer.",
-  "website": "https://github.com/mohnish-ydv/mohnish-island",
-  "source": "https://github.com/mohnish-ydv/mohnish-island",
-  "platforms": [
-    "android"
-  ],
+  "url": "https://mohnish-ydv.github.io/mohnish-island/",
+  "repository": "https://github.com/mohnish-ydv/mohnish-island",
+  "description": "Android overlay that shows music, charging, notifications, calls, timers and other live activities in a pill at the top of the screen.",
+  "kind": "software",
+  "section": "system-tools",
+  "tags": ["notifications", "offline", "privacy"],
   "license": "MIT",
-  "pricing": "free",
-  "tags": [
-    "notifications",
-    "customisation",
-    "offline",
-    "privacy"
-  ],
-  "sections": [
-    "system-tools"
-  ]
+  "platforms": ["android"]
 }
