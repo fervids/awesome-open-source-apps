@@ -1,0 +1,11 @@
+{
+  "name": "Live Recorder Studio",
+  "url": "https://studio.ianlab.net.eu.org/",
+  "repository": "https://github.com/fervids/Live-Recorder-Studio",
+  "description": "Windows app that previews and records TikTok LIVE streams to local MP4s, with auto-record and trimming.",
+  "kind": "software",
+  "section": "media",
+  "tags": ["video", "streaming", "recording"],
+  "license": "MIT",
+  "platforms": ["windows"]
+}
